@@ -2,6 +2,10 @@
 
 An original, production-quality Android launcher (Android 8.0 / API 26+) built with **Kotlin**, **Jetpack Compose**, **Material 3**, **MVVM**, **Room**, **DataStore**, and **Coil**, featuring a Liquid Glass UI aesthetic.
 
+## Download APK (Android 8.0+)
+- **Direct APK Download**: [Nova-iOS-Launcher-v1.0.0-debug.apk](https://github.com/enderloopyoutube-sudo/NovaIosLauncher/raw/main/releases/Nova-iOS-Launcher-v1.0.0-debug.apk) (`22 MB` — ready to install directly on Android 8.0+ devices)
+- **Unsigned Release AAB**: [Nova-iOS-Launcher-v1.0.0-unsigned.aab](https://github.com/enderloopyoutube-sudo/NovaIosLauncher/raw/main/releases/Nova-iOS-Launcher-v1.0.0-unsigned.aab) (`5.3 MB` — R8 minified & shrunk Android App Bundle ready for Play Store signing)
+
 ## Key Features
 - **Home Screen & Dock**: Paged icon grid (`3–6` columns, `4–7` rows), customizable frosted dock (`4–5` apps), folders, move/swap & folder creation, long-press app menus, swipe & double-tap gestures.
 - **App Library (App Drawer)**: Real-time `PackageManager` loading, search, alphabetical/usage sorting, category chips, recently used apps, hidden apps manager.
