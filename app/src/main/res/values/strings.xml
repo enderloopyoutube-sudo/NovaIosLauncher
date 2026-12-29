@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Nova iOS Launcher</string>
+    <string name="notification_listener_label">Nova Notification Preview</string>
+    <string name="notification_listener_description">Allows Nova iOS Launcher to display authorized notification previews on the Nova Lock Screen and icon badges. Notification content stays strictly on your device.</string>
+    <string name="accessibility_service_label">Nova Gesture Lock</string>
+    <string name="accessibility_service_description">Used exclusively to perform the system lock screen action when you double-tap the home screen. Nova does not read screen content or collect any data.</string>
+    <string name="widget_pick_title">Choose an Android Widget</string>
+    <string name="default_launcher_prompt">Set Nova iOS Launcher as your default Home app for the full experience.</string>
+</resources>

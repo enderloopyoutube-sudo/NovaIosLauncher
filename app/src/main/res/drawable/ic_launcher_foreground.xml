@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Translucent Liquid Glass rounded ring -->
+    <path
+        android:fillColor="#28FFFFFF"
+        android:pathData="M54,30 C67.25,30 78,40.75 78,54 C78,67.25 67.25,78 54,78 C40.75,78 30,67.25 30,54 C30,40.75 40.75,30 54,30 Z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#99FFFFFF" />
+    <!-- Original four-point Nova star -->
+    <path android:pathData="M54,34 L58.5,49.5 L74,54 L58.5,58.5 L54,74 L49.5,58.5 L34,54 L49.5,49.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="74"
+                android:endY="74"
+                android:startX="34"
+                android:startY="34"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#BAE6FD" android:offset="0.55" />
+                <item android:color="#38BDF8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Small orbital accent dot -->
+    <path
+        android:fillColor="#E0F2FE"
+        android:pathData="M69,39m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0" />
+</vector>
